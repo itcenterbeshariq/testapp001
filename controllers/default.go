@@ -21,3 +21,6 @@ func (c *MainController) N() {
 func (c *MainController) M() {
 	c.TplName = "m.html"
 }
+func (c *MainController) A() {
+	c.TplName = "App.html"
+}

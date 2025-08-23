@@ -14,4 +14,5 @@ func init() {
 
 	beego.Router("/m", &controllers.MainController{}, "get:M")
 
+	beego.Router("/a", &controllers.MainController{}, "get:A")
 }
