@@ -8,6 +8,10 @@ import (
 func init() {
 	beego.Router("/", &controllers.MainController{})
 
+	beego.Router("/n", &controllers.MainController{}, "get:N")
+
+	beego.Router("/", &controllers.MainController{})
+
 	beego.Router("/m", &controllers.MainController{}, "get:M")
 
 }

@@ -14,6 +14,10 @@ func (c *MainController) Get() {
 	c.TplName = "index.tpl"
 }
 
+func (c *MainController) N() {
+	c.TplName = "nurbek.html"
+}
+
 func (c *MainController) M() {
 	c.TplName = "m.html"
 }
