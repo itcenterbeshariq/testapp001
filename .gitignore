@@ -1,4 +1,46 @@
-.exe
+# Binaries for programs and plugins
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
 
-.idea
+# Test binary, built with `go test -c`
+*.test
 
+# Output of the go coverage tool, specifically when used with `-o`
+*.out
+
+# Beego specific
+/logs/
+/conf/app.conf.example # If you have a template, ignore the actual config
+/views/
+/static/
+/routers/
+/models/
+/controllers/
+
+# Project-specific binaries and build artifacts
+# For example, if your main binary is named 'example-beego'
+example-beego
+# Or if you use 'bee run' which often compiles to the project root
+*/
+!*/
+!*/main.go
+!*/routers/
+!*/controllers/
+!*/models/
+!*/views/
+!*/static/
+!*/conf/
+
+# Dependency directories
+# Go modules
+/vendor/
+
+# IDE and editor specific files
+.idea/
+.vscode/
+*.swp
+*.bak
+*~
